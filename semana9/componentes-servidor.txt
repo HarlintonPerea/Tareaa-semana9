@@ -1,0 +1,25 @@
+Sistema operativo:
+Es la base sobre la que corre todo el entorno del servidor. Administra los recursos
+del hardware (memoria, procesador, red) y permite que los programas como Node.js
+se ejecuten de forma estable y segura.
+
+Node.js:
+Es el entorno de ejecución que permite correr código JavaScript fuera del navegador,
+directamente en el servidor. Gestiona las solicitudes entrantes de forma eficiente
+usando un modelo de eventos asíncronos, lo que lo hace ideal para aplicaciones web.
+
+Aplicación server.js:
+Es el archivo principal que define el comportamiento del servidor. Contiene las rutas
+(endpoints) que responden a las solicitudes de los usuarios y la lógica de la
+aplicación, en este caso construida con el framework Express.
+
+Puerto:
+Es el canal numérico por el que el servidor escucha las solicitudes de red. En este
+proyecto se usa el puerto 3000. Permite que el sistema operativo dirija el tráfico
+de red hacia la aplicación correcta cuando llega una solicitud.
+
+Logs:
+Son registros automáticos de la actividad del servidor: solicitudes recibidas,
+errores, tiempos de respuesta y eventos del sistema. Son esenciales para monitorear
+el funcionamiento del servidor, detectar fallos y hacer seguimiento del uso de
+la aplicación.

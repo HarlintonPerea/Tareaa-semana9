@@ -1,0 +1,15 @@
+Al ejecutar el comando "node server.js", el proceso de Node.js inicia y carga la
+aplicación Express definida en el archivo. En la terminal aparece el mensaje:
+"Servidor ejecutándose en puerto 3000", lo que confirma que el servidor está activo
+y escuchando solicitudes.
+
+Al visitar http://localhost:3000 en el navegador, el servidor responde con el texto:
+"Servidor activo y funcionando".
+
+Al visitar http://localhost:3000/estado, el servidor responde con un objeto JSON:
+{
+  "estado": "Servidor funcionando",
+  "servicio": "API comunitaria"
+}
+Esto indica que la ruta /estado está correctamente configurada y devuelve
+información del estado de la API en formato estructurado.
